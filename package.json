@@ -1,0 +1,7 @@
+{
+  "name": "household-ledger",
+  "private": true,
+  "scripts": {
+    "build": "node generate-config.js"
+  }
+}
